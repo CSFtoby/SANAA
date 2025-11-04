@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SANAA_Config>
+<NombreEmpresa>Cooperativa Sagrada Familia</NombreEmpresa>
+<NombreEmpresaRemota>S A N A A</NombreEmpresaRemota>
+<usuarioOracle>spub</usuarioOracle>
+<contrasenaOracle>4c4pulc0</contrasenaOracle>
+<ServiceName>csfdes</ServiceName>
+<UsuarioProxy>admin</UsuarioProxy>
+<contrasenaProxy>000</contrasenaProxy>
+<IpProxy>http://193.1.1.254:3128/</IpProxy>
+<IpSocket>193.1.24.2</IpSocket>
+<PuertoSocket>6473</PuertoSocket>
+<IpRouter>193.1.24.1</IpRouter>
+<Proveedor>CLARO</Proveedor>
+</SANAA_Config>
